@@ -1,0 +1,40 @@
+{
+  "name": "my-app",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@skyscanner/backpack-react-scripts": "11.2.4",
+    "date-fns": "^4.4.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "react-transition-group": "^4.4.5"
+  },
+  "devDependencies": {
+    "@skyscanner/backpack-web": "43.19.0",
+    "esbuild": "0.19.12",
+    "sass": "1.77.8"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "start-ssr": "react-scripts start-ssr",
+    "build": "react-scripts build",
+    "build-ssr": "react-scripts build-ssr",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "overrides": {
+    "esbuild": "0.19.12"
+  }
+}

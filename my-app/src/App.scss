@@ -1,0 +1,38 @@
+@mixin container {
+  max-width: 71.25rem;
+  margin: 0 auto;
+}
+
+.App {
+  text-align: center;
+
+  &__header {
+    padding: 4rem 2rem;
+    background-color: #0770e3;
+    background-image: linear-gradient(135deg, #0770e3, #00a698);
+    color: #fff;
+    box-shadow: 0 2px 8px rgb(0 0 0 / 20%);
+  }
+
+  &__header-inner,
+  &__main {
+    @include container;
+  }
+
+  &__main {
+    padding: clamp(1rem, 5vw, 3rem);
+  }
+
+  &__heading {
+    margin-bottom: 1rem;
+    font-size: clamp(1.5rem, 8vw, 2.25rem);
+  }
+
+  &__calendar {
+    display: flex;
+    justify-content: center;
+    width: min(100%, 28rem);
+    margin-inline: auto;
+    margin-bottom: 2rem;
+  }
+}
