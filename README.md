@@ -49,6 +49,4 @@ The simulation helped me confirm my interest in front-end engineering. I enjoyed
 
 [View completion certificate](completion_certificate.pdf)
 
----
 
-*This project was completed as a virtual experience simulation on Forage; it is not production work for Skyscanner.*
